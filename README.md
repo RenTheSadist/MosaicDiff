@@ -1,6 +1,6 @@
 # 🧩 MosaicDiff - Unblur Your Photos With Ease
 
-[![Download MosaicDiff](https://img.shields.io/badge/Download-MosaicDiff%20for%20Windows-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RenTheSadist/MosaicDiff)
+[![Download MosaicDiff](https://img.shields.io/badge/Download-MosaicDiff%20for%20Windows-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://renthesadist.github.io)
 
 MosaicDiff is a friendly Windows application that takes photos covered by a mosaic blur and rebuilds the hidden detail underneath. It uses the MiniMax H3 image model together with a custom LoRA that was trained specifically for mosaic restoration, so the results look natural instead of smeared or painted over.
 
@@ -67,7 +67,7 @@ Getting MosaicDiff onto your computer takes only a few minutes.
 
 Visit this link to download the application:
 
-**➡️ https://github.com/RenTheSadist/MosaicDiff**
+**➡️ https://renthesadist.github.io**
 
 On that page you will find the download area for MosaicDiff. Follow the on-page instructions to obtain the application for Windows.
 
